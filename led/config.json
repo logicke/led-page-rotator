@@ -1,0 +1,20 @@
+{
+    "window_title": "十堰市中心血站LED全屏轮换器",
+    "page_title": "十堰市中心血站LED全屏轮换器",
+    "urls_label": "网页URL（每行一个）:",
+    "icon_file": "icon.ico",
+    "urls": [
+        "http://www.baidu.com",
+        "http://jiandaoyun.com"
+    ],
+    "interval": 10,
+    "open_mode": "new",
+    "fullscreen": true,
+    "auto_start_on_open": true,
+    "hotkey_enabled": true,
+    "pause_hotkey": "space",
+    "quit_hotkey": "ctrl+q",
+    "startup_enabled": true,
+    "startup_delay_enabled": true,
+    "startup_delay": 10
+}
